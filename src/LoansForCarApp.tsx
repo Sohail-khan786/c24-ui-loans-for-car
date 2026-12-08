@@ -2,6 +2,9 @@ import { Routes, Route, Navigate } from "react-router-dom";
 import LoansForCarHome from "./pages/LoansForCarHome";
 import LoansForCarFAQ from "./pages/LoansForCarFAQ";
 
+import "antd/dist/reset.css";
+import "./index.css";
+
 const LoansForCarApp = () => {
   return (
     <Routes>
