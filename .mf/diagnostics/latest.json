@@ -1,10 +1,10 @@
 {
   "latestErrorEvent": {
     "code": "TYPE-001",
-    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"/Users/apple/.nvm/versions/node/v26.1.0/bin/node /Users/apple/workspace/react/mfe/c24-ui-loans-for-car/node_modules/typescript/bin/tsc --project /Users/apple/workspace/react/mfe/c24-ui-loans-for-car/node_modules/.federation/tsconfig.7604d88d9ac62f15ad5e0943e4adff9c.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"/Users/apple/.nvm/versions/node/v26.1.0/bin/node /Users/apple/workspace/react/mfe/c24-ui-loans-for-car/node_modules/typescript/bin/tsc --project /Users/apple/workspace/react/mfe/c24-ui-loans-for-car/node_modules/.federation/tsconfig.e473ad2f0e71c69977c49f646bbb6cd5.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
     "args": {
-      "cmd": "/Users/apple/.nvm/versions/node/v26.1.0/bin/node /Users/apple/workspace/react/mfe/c24-ui-loans-for-car/node_modules/typescript/bin/tsc --project /Users/apple/workspace/react/mfe/c24-ui-loans-for-car/node_modules/.federation/tsconfig.7604d88d9ac62f15ad5e0943e4adff9c.json"
+      "cmd": "/Users/apple/.nvm/versions/node/v26.1.0/bin/node /Users/apple/workspace/react/mfe/c24-ui-loans-for-car/node_modules/typescript/bin/tsc --project /Users/apple/workspace/react/mfe/c24-ui-loans-for-car/node_modules/.federation/tsconfig.e473ad2f0e71c69977c49f646bbb6cd5.json"
     },
-    "timestamp": 1796720424948
+    "timestamp": 1796801163542
   }
 }
