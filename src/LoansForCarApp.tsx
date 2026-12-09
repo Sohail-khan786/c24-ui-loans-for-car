@@ -9,6 +9,7 @@ const LoansForCarApp = () => {
   return (
     <Routes>
       <Route index element={<LoansForCarHome />} />
+      <Route path="/home" element={<LoansForCarHome />} />
       <Route path="faq" element={<LoansForCarFAQ />} />
       <Route path="*" element={<Navigate to="" replace />} />
     </Routes>
